@@ -29,6 +29,7 @@ def link(href,label,key='',cls=''):
     return f'<a href="{e(href)}" class="{cls}"{attr}>{e(label)}{icon(key) if key else ""}</a>'
 
 cv = link('Muhammad_El_Sayeh_CV.pdf','Download CV','download','btn')
+game = '<a class="btn game-link" href="game.html"><svg width="22" height="18" viewBox="0 0 24 20" stroke="currentColor" stroke-width="1.7" fill="none" aria-hidden="true"><path d="M7 4h10q4 0 5 11 0 5-6-1H8q-6 6-6 1Q3 4 7 4ZM5 9h6M8 6v6m7-2h2m0-2h2"/></svg>Play my journey</a>'
 social = link(github,'GitHub','out') + link(linkedin,'LinkedIn','out') + link(toptal,'Toptal','out')
 def heading(key,label):
     return f'<div class="heading"><span class="kicker">{list(nav).index(key)+1:02}</span><h2>{e(label)}</h2></div>'
@@ -102,6 +103,7 @@ html = f"""<!doctype html>
     <div class="controls">
       <button id="flip" aria-pressed="false">Flip card <span aria-hidden="true">↻</span></button>
       <button id="enter" class="primary">Open portfolio <span aria-hidden="true">↗</span></button>
+      {game}
     </div>
   </div>
   <button id="bypass">Skip intro</button>
@@ -119,7 +121,7 @@ html = f"""<!doctype html>
 <h1>Muhammad El-Sayeh<span>, Ph.D.</span></h1>
 <p class="role">{e(c.role)}</p>
 <p class="lead">{e(c.intro)}</p>
-<div class="actions">{link('#work','Explore My Work','down','btn primary')}{cv}{link('#contact','Contact Me','mail')}</div>
+<div class="actions">{link('#work','Explore My Work','down','btn primary')}{cv}{game}{link('#contact','Contact Me','mail')}</div>
 <div class="social">{social}{link('#publications','Publications','down')}</div>
 <div class="effects" hidden><button id="replay">View 3D card</button><button id="motion">Pause motion</button></div>
 <div class="print-contact">{link("mailto:"+email,email)} &middot; {link(url,url)} &middot; {link(github,"GitHub")} &middot; {link(linkedin,"LinkedIn")} &middot; {link(toptal,"Toptal")}</div>

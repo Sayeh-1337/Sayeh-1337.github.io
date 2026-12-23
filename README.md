@@ -13,6 +13,14 @@ This is a static GitHub Pages site. The checked-in HTML contains every section a
 
 ## Review before publishing
 
+### Signal Keeper
+
+The card and hero both link to `game.html`. The game uses local browser APIs. Edit chapters, objectives, combat and input in `game.js`, canvas artwork in `world.js` and layout in `game.css`. No game build or asset download is needed.
+
+Select any mission or play the four chapters in sequence. Move with WASD, arrows or a pointer drag. Weapons fire automatically. Use Space or the Pulse button to clear nearby threats and incoming shots. Escape or P pauses and resumes. Sound starts muted. Mission checkmarks last only for the current page session.
+
+### Portfolio introduction
+
 The intro uses a native dialog, CSS 3D transforms and a canvas in `motion.js` and `motion.css`. Open the root URL without a fragment to see the splash. Escape and Skip intro enter the site. Section links and reduced motion bypass the intro. View 3D card reopens it from the hero. Keep `MuSA_P.jpg` and `serpents.svg` alongside the HTML. If the domain changes, regenerate `portfolio-qr.png` with a four-module quiet zone, update the card text and accessible label, and decode a mobile screenshot to verify the new URL.
 
 - Check 320, 375, 768, 1024, 1440 and 1920 pixel widths. Test Tab, Enter, Escape, mobile menu, all anchors, disclosures, PDF download, mail and profile links. Test with scripting disabled and reduced motion enabled.

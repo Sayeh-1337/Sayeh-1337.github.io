@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Signal Keeper · MuSA’s journey</title>
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="game.css">
+</head>
+<body>
+<main>
+  <header>
+    <a href="index.html#main">← Portfolio</a>
+    <h1>SIGNAL <span>KEEPER</span></h1>
+    <button id="sound" aria-pressed="false">Sound off</button>
+  </header>
+  <div class="console">
+    <div class="status">
+      <img src="MuSA_P.jpg" alt="MuSA, the hooded defender" width="48" height="48">
+      <div class="pilot"><strong>MuSA</strong><meter id="health" min="0" max="100" value="100" aria-label="Shield strength"></meter></div>
+      <div class="mission"><small id="zone"></small><b id="task" aria-live="polite"></b></div>
+      <button id="pause" hidden>Pause</button>
+    </div>
+    <div class="scene">
+      <canvas width="1100" height="570" aria-label="Move the hooded defender to glowing objectives and avoid enemies.">This arcade game requires Canvas.</canvas>
+      <div id="brief">
+        <small id="label"></small>
+        <h2 id="title"></h2>
+        <p id="story"></p>
+        <div class="actions"><button id="start"></button><button id="reset" hidden>Restart</button></div>
+      </div>
+      <div id="toast" role="status"></div>
+    </div>
+    <div id="deck" aria-label="Choose a mission"></div>
+    <div id="tools" hidden>
+      <div><strong>WASD / arrows</strong> or drag to move<br>Automatic fire · <strong>Space</strong> for pulse</div>
+      <button id="pulse">Pulse ready</button>
+    </div>
+  </div>
+  <footer>Four missions inspired by Muhammad El-Sayeh’s engineering journey. <a href="index.html#work">Explore the real projects ↗</a></footer>
+  <noscript>Enable JavaScript to play. The portfolio is available without it.</noscript>
+</main>
+<script src="world.js"></script>
+<script src="game.js"></script>
+</body>
+</html>

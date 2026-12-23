@@ -1,0 +1,81 @@
+* { box-sizing:border-box }
+:root { color-scheme:dark; --tone:#6ff8ed; --line:#263849 }
+body { margin:0; min-height:100svh; background:radial-gradient(ellipse at top,#10253a,#050a13 72%); color:#edf6ff; font:16px/1.45 "Segoe UI",Arial,sans-serif }
+main { width:min(1180px,96%); margin:auto }
+header,.status,#tools,footer,.actions { display:flex; align-items:center; gap:16px; justify-content:space-between }
+header { padding:clamp(10px,2vh,23px) 0 }
+h1,small,button,#task,.pilot,header a { font:600 14px/1.4 Consolas,monospace; letter-spacing:.03em }
+h1 { margin:0; font-size:clamp(14px,2.2vw,24px); letter-spacing:.16em; text-align:center }
+span,small,a,#task { color:var(--tone) }
+a { text-decoration:none }
+a:hover { text-decoration:underline }
+button { padding:10px 16px; border:1px solid #39536a; border-radius:7px; color:white; background:#0d1d2f; cursor:pointer; min-height:44px }
+button:hover { border-color:var(--tone) }
+button:focus-visible,a:focus-visible { outline:3px solid #ffda88; outline-offset:2px }
+[hidden] { display:none!important }
+.console { background:#09131f; border-radius:16px; overflow:hidden; border:1px solid var(--line); box-shadow:0 24px 70px #0005 }
+.status,#tools { padding:13px 22px }
+.status img { border-radius:50%; border:1px solid var(--tone) }
+meter { display:block; width:130px; height:12px; margin-top:3px }
+meter::-webkit-meter-optimum-value { background:var(--tone) }
+.mission { margin-left:auto; text-align:right }
+small { display:block; text-transform:uppercase; letter-spacing:.15em; font-size:12px }
+#zone { color:#a6b6c9 }
+.scene { position:relative; isolation:isolate; height:clamp(385px,63svh,660px); border-block:1px solid var(--line) }
+canvas { width:100%; height:100%; display:block; touch-action:none }
+#brief { position:absolute; inset:0; background:linear-gradient(90deg,#050b16fa,#050b16d9 32%,transparent 72%); display:flex; align-items:flex-start; flex-direction:column; justify-content:center; padding:5% }
+h2 { font-size:clamp(34px,5vw,68px); letter-spacing:-.05em; line-height:1.04; margin:16px 0; max-width:60%; text-wrap:balance }
+p { max-width:min(46%,455px); color:#d3e3ef; font-size:clamp(15px,1.45vw,18px); margin:0 0 25px }
+#start,#pulse { background:var(--tone); border-color:transparent; color:#06111c; font-weight:bold }
+#start { padding:14px 22px }
+#start:hover,#pulse:hover { filter:brightness(1.15) }
+#deck { display:grid; grid-template-columns:repeat(4,1fr) }
+#deck button { padding:18px 8%; background:transparent; border:0; border-right:1px solid var(--line); border-radius:0; text-align:left; line-height:1.8 }
+#deck button[aria-pressed=true],#deck button:hover { box-shadow:inset 0 3px var(--tone); background:#132336 }
+#deck button:focus-visible { outline-offset:-4px }
+#deck small { font-size:11px }
+#tools,footer { font-size:14px; color:#abbcd0 }
+#tools strong { color:white }
+#pulse { width:155px; touch-action:manipulation }
+#pulse:disabled { color:#9fbbcb; background:#18283d; cursor:default }
+footer { padding:18px 4px }
+#toast { position:absolute; top:4%; left:50%; transform:translateX(-50%); pointer-events:none; background:#06111deb; color:var(--tone); border-radius:6px; padding:7px 14px; font-weight:bold; text-align:center }
+#toast:empty { display:none }
+@media(max-width:720px) {
+  main { width:100% }
+  header,.status,#tools,footer { padding:8px 10px; gap:7px }
+  header a,button,#task,.pilot { font-size:12px; letter-spacing:0 }
+  button { padding:7px 9px }
+  h1 { max-width:105px }
+  .console { border-radius:0 }
+  .status img { width:34px; height:34px }
+  meter { width:55px }
+  small,#deck small { font-size:10px }
+  #deck { grid-template-columns:1fr 1fr }
+  #deck button { padding:8px 12px }
+  .scene { height:clamp(390px,calc(100svh - 260px),680px) }
+  .console:has(#brief[hidden]) .scene { height:clamp(300px,calc(100svh - 212px),680px) }
+  #brief { justify-content:flex-end; background:linear-gradient(0deg,#040a15 0%,#040a15da 39%,transparent 72%); padding:5% }
+  #brief p,h2 { max-width:100%; margin:8px 0 12px }
+  #brief p { font-size:14px }
+  #start { padding:11px 16px }
+  #tools,footer { font-size:12px }
+  footer { display:block }
+  #pulse { width:110px }
+  #toast { width:max-content; max-width:90%; font-size:13px }
+}
+@media(max-height:550px) and (orientation:landscape) {
+  header { padding:2px 8px }
+  header button { min-height:32px; padding:3px 10px }
+  h1 { max-width:none; font-size:14px }
+  footer { display:none }
+  .status,#tools { padding:3px 10px }
+  .status img { width:32px; height:32px }
+  .scene,.console:has(#brief[hidden]) .scene { height:max(182px,calc(100svh - 162px)) }
+  #deck { grid-template-columns:repeat(4,1fr) }
+  #deck button { padding:4px 10px }
+  #brief { padding:2%; justify-content:center; background:linear-gradient(90deg,#050b16fa,#050b16d9 40%,transparent 80%) }
+  #brief p,h2 { max-width:58%; font-size:13px; margin:4px 0 10px }
+  h2 { font-size:26px }
+  #start { padding:7px 12px }
+}

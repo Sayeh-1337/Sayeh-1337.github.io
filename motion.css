@@ -43,6 +43,18 @@ body:has(#arrival[open]) #orbit { opacity:1; z-index:8; background:radial-gradie
 .controls,.effects:not([hidden]) { display:flex; align-items:center; justify-content:center; gap:14px; flex-wrap:wrap }
 .controls button { font-size:clamp(13px,3.4vw,16px); font-weight:600; padding:10px clamp(10px,3vw,22px); min-height:46px }
 .controls span { font-size:1.25em }
+.game-link { color:#d4c6ff; border-color:#9482d8; background:#241e43; font-weight:600; font-size:15px }
+.game-link:hover { background:#41346b; color:white }
+.controls { max-width:94vw }
+@media(max-width:580px) {
+  .controls { max-width:310px; gap:10px }
+  .controls .game-link { width:100%; justify-content:center }
+}
+@media(max-height:460px) {
+  .deck { width:min(80vw,95vh) }
+  .stage { gap:12px }
+  #arrival .controls { gap:6px }
+}
 .effects:not([hidden]) { justify-content:flex-start; margin-top:24px; gap:12px }
 .effects button { font:13px Consolas,monospace; color:var(--accent); padding:7px 11px; min-height:36px }
 @keyframes spin { to { transform:rotate(360deg) } }
