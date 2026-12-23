@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320">
+ <defs>
+  <linearGradient id="ruby" x2=".45" y2="1">
+   <stop stop-color="#fff0cb"/><stop offset=".24" stop-color="#ff766a"/><stop offset=".63" stop-color="#fb294f"/><stop offset="1" stop-color="#941437"/>
+  </linearGradient>
+  <g id="flank">
+   <path d="M157 288C107 242 37 208 65 149Q80 119 111 120L93 113 67 116 49 130 28 127 13 106 43 88 60 67 96 72 119 56 115 85C172 156 55 145 87 202Q98 222 136 234L149 255C112 234 62 204 82 174C43 223 136 244 157 288Z"/>
+   <path fill="#240d23" d="m41 94 48-11 17 5-28 3-12 11-19-1 13-5zM20 110l10-7 3 5z"/>
+   <path fill="#ffebba" d="m52 96 22-4-10 7z"/>
+   <path d="m36 131 10 1-3 15zm16 1 10-8-2 15zm21-7 28 1-9 6-27 3zM24 156c2 65 64 104 102 117C60 265 22 219 24 156Z"/>
+  </g>
+ </defs>
+ <g fill="none" stroke="#e93758">
+  <path stroke-width="2" d="M45 72 160 6l115 66m15 72v86L160 308 30 230v-86" opacity=".65"/>
+  <circle cx="160" cy="159" r="147" stroke-dasharray="2 9" opacity=".55"/>
+ </g>
+ <g fill="url(#ruby)">
+  <use href="#flank"/><use href="#flank" transform="translate(320) scale(-1 1)"/>
+  <path d="m160 19 16 26 21-10-9 43 8 16-12 40-24 19-24-19-12-40 8-16-9-43 21 10z"/>
+  <path d="M139 146q-48 37 19 81l2 51 3-51q67-44 18-81l-21 16z"/>
+ </g>
+ <path fill="#240d23" d="m160 35-7 28 7 21 7-21zm-32 53 24 13 4 20-21-15zm64 0-24 13-4 20 21-15zm-43 40 7 2-1 7zm22 0-7 2 1 7zm-29 38 18 26 18-26-18 47z"/>
+ <path fill="#fff5db" d="m134 96 15 8 2 7-13-8zm52 0-15 8-2 7 13-8z"/>
+</svg>
